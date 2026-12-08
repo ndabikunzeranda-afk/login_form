@@ -1,0 +1,94 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background: #f3f5f9;
+  color: #202b3c;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.login-card {
+  width: min(100%, 400px);
+  padding: 40px;
+  border: 1px solid #e6eaf0;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 12px 32px rgb(32 43 60 / 8%);
+}
+
+h1 {
+  margin: 0;
+  font-size: 1.8rem;
+  text-align: center;
+}
+
+.subtitle {
+  margin: 10px 0 28px;
+  color: #687386;
+  text-align: center;
+}
+
+form {
+  display: grid;
+  gap: 10px;
+}
+
+label {
+  margin-top: 8px;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+input {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #cbd3df;
+  border-radius: 6px;
+  font: inherit;
+}
+
+input:focus {
+  border-color: #356ae6;
+  outline: 3px solid rgb(53 106 230 / 15%);
+}
+
+button {
+  margin-top: 14px;
+  padding: 13px;
+  border: 0;
+  border-radius: 6px;
+  background: #356ae6;
+  color: #fff;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 600;
+}
+
+button:hover {
+  background: #2857c5;
+}
+
+button:focus-visible {
+  outline: 3px solid #202b3c;
+  outline-offset: 3px;
+}
+
+.form-message {
+  min-height: 1.25em;
+  margin: 4px 0 0;
+  color: #2857c5;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+@media (max-width: 480px) {
+  .login-card {
+    padding: 30px 24px;
+  }
+}
