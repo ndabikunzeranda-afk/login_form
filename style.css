@@ -87,6 +87,46 @@ button:focus-visible {
   text-align: center;
 }
 
+.error-message {
+  color: #b42318;
+}
+
+.account-prompt {
+  margin: 20px 0 0;
+  color: #687386;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+.account-prompt a {
+  color: #2857c5;
+  font-weight: 600;
+}
+
+.home-card {
+  text-align: center;
+}
+
+.logout-link {
+  display: inline-block;
+  margin-top: 16px;
+  padding: 12px 22px;
+  border-radius: 6px;
+  background: #356ae6;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.logout-link:hover {
+  background: #2857c5;
+}
+
+.logout-link:focus-visible {
+  outline: 3px solid #202b3c;
+  outline-offset: 3px;
+}
+
 @media (max-width: 480px) {
   .login-card {
     padding: 30px 24px;

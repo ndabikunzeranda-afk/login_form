@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Create a demo account">
+  <title>Create account</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="login-card">
+    <h1>Create account</h1>
+    <p class="subtitle">Register to use this login demo</p>
+
+    <form id="create-account-form">
+      <label for="email">Email address</label>
+      <input
+        id="email"
+        name="email"
+        type="email"
+        placeholder="you@example.com"
+        autocomplete="email"
+        required
+      >
+
+      <label for="password">Password</label>
+      <input
+        id="password"
+        name="password"
+        type="password"
+        autocomplete="new-password"
+        minlength="8"
+        required
+      >
+
+      <label for="confirm-password">Confirm password</label>
+      <input
+        id="confirm-password"
+        name="confirm-password"
+        type="password"
+        autocomplete="new-password"
+        minlength="8"
+        required
+      >
+
+      <button type="submit">Create account</button>
+      <p class="form-message" role="status" aria-live="polite">
+        Demo only: account data stays in this browser and is not secure for real users.
+      </p>
+    </form>
+
+    <p class="account-prompt">Already registered? <a href="index.html">Sign in</a></p>
+  </main>
+</body>
+</html>
